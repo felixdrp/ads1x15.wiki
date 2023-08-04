@@ -6,8 +6,8 @@
 
 Please add a little description and a link to your example:
 
-## Shared 
-#3
+## Shared knowledge
+[Issue #3](https://github.com/felixdrp/ads1x15/issues/3)
 
 we have a problem with the communication to our ads1115 chip.
 When we read out the chip using code similar to single-shot-example.js the channels get messed up.
